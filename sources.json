@@ -1,0 +1,13 @@
+{
+  "_ayuda": "Añade aquí SOLO webs que permitan rastreo (robots.txt) o de las que tengas permiso/feed. Pon enabled:true para activarlas. El script respeta robots.txt y salta lo que esté prohibido.",
+  "productos": [
+    {
+      "enabled": false,
+      "tienda": "EJEMPLO tienda",
+      "marca": "Binom Fitness",
+      "tipo": "Cinta de correr",
+      "modelo": "Ejemplo modelo",
+      "url": "https://www.ejemplo.com/producto-1"
+    }
+  ]
+}
